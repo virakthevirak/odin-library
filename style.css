@@ -1,0 +1,64 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: fit-content;
+    align-items: center;
+    gap: 16px;
+    background-color: #f4d2d2;
+}
+
+.book-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.card {
+    padding: 26px;
+    border: 1px solid black;
+    border-left: 8px solid black;
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: space-around;
+    gap: 8px;
+    width: 120px;
+    height: 240px;
+    background-color: #782d2d;
+    color: wheat;
+}
+
+.books-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 16px;
+    gap: 16px;
+    align-items: flex-start;
+    align-self: start;
+    padding-left: 10%;
+    padding-right: 10%;
+    background-color: #facccc;
+}
+
+.book-title {
+    font-weight: bold;
+}
+
+.book-pages {
+    font-weight: 100;
+    font-size: small;
+}
+
+.book-form{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+

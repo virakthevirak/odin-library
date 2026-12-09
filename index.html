@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Library</title>
+  <script src="index.js" defer></script>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <h1 class="title">Library</h1>
+ 
+  <label for="book-form">Add a book:
+  <form action="#" class="book-form" id="book-form">
+    <label for="form-book-title">Title:
+    <input type="text" id="form-book-title" name="form-book-title" placeholder="The Bible"></label>
+    <label for="form-book-author">Author:
+    <input type="text" id="form-book-author" name= "form-book-author" placeholder="Joe Doe"></label>
+    <label for="form-book-page">Page Count:
+    <input type="text" class="form-book-page" id="form-book-page" placeholder="123"></label>
+    <button type="button" name="form-book-add" id="form-book-add">Add</button>
+  </form>
+  </label>
+
+
+  <h2>Books</h2>
+  <p>book list, they have two buttons, read and delete</p>
+  <div class="books-container" id="books-container">
+    <div class="card">
+      <p class="book-title">The Bible</p>
+      <p class="book-author">by Joe Doe</p>
+      <p class="book-pages">300 pages</p>
+      <p class="book-read">Read</p>
+      <button title="book-read">Unread</button>
+      <button title="book-delete">Delete</button>
+    </div>
+  
+  </div>
+</body>
+</html>
